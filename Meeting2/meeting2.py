@@ -17,8 +17,14 @@
 # age = 10
 # print(name + age)
 
-var1 = 77.980
-var2 = 77
+# var1 = 77.980
+# var2 = 77
 
-print(type(var1))
-print(type(var2))
+# print(type(var1))
+# print(type(var2))
+
+number = 42
+text = str(number)
+
+print("I'm " + text + " years old")
+print(type(text))
